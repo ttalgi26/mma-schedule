@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T20:39:58+09:00",
+ "updated_at": "2026-11-29T07:07:40+09:00",
  "source": "https://www.mma.go.kr",
  "errors": [],
  "recruits": [
@@ -68,7 +68,7 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=93&gsgeul_no=1523530&ilryeon_no=2"
     }
    ],
-   "fetched_at": "2026-11-28T20:39:58+09:00"
+   "fetched_at": "2026-11-29T07:07:40+09:00"
   },
   {
    "id": "94-1523543",
@@ -118,7 +118,7 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=94&gsgeul_no=1523543&ilryeon_no=1"
     }
    ],
-   "fetched_at": "2026-11-28T20:39:58+09:00"
+   "fetched_at": "2026-11-29T07:07:40+09:00"
   },
   {
    "id": "92-1523546",
@@ -163,7 +163,7 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=92&gsgeul_no=1523546&ilryeon_no=1"
     }
    ],
-   "fetched_at": "2026-11-28T20:39:58+09:00"
+   "fetched_at": "2026-11-29T07:07:40+09:00"
   },
   {
    "id": "93-1523476",
@@ -853,16 +853,6 @@
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=69&mc=usr0000127"
   },
   {
-   "no": "1522948",
-   "title": "육군 제2외국어어학병 모집일정 안내(2027년도 입…",
-   "posted": "2026-08-28",
-   "pinned": true,
-   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=69&gsgeul_no=1522948&mc=usr0000127",
-   "branch": "army",
-   "board": "notice",
-   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=69&mc=usr0000127"
-  },
-  {
    "no": "1522932",
    "title": "육군 기술행정병 민간자격증 정비 목록 알림",
    "posted": "2026-08-24",
@@ -928,6 +918,16 @@
    "posted": "2026-10-22",
    "pinned": false,
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=69&gsgeul_no=1523315&mc=usr0000127",
+   "branch": "army",
+   "board": "notice",
+   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=69&mc=usr0000127"
+  },
+  {
+   "no": "1523310",
+   "title": "2027년 2월 입영 「육군 기술행정병」 모집 안내",
+   "posted": "2026-10-21",
+   "pinned": false,
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=69&gsgeul_no=1523310&mc=usr0000127",
    "branch": "army",
    "board": "notice",
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=69&mc=usr0000127"
