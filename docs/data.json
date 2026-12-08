@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T22:13:50+09:00",
+ "updated_at": "2026-12-08T13:20:13+09:00",
  "source": "https://www.mma.go.kr",
  "errors": [],
  "recruits": [
@@ -1063,16 +1063,6 @@
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
   },
   {
-   "no": "1523007",
-   "title": "'26년 11월 입영(26-108회차)하는 해군 병…",
-   "posted": "2026-09-07",
-   "pinned": true,
-   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=70&gsgeul_no=1523007&mc=usr0000128",
-   "branch": "navy",
-   "board": "notice",
-   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
-  },
-  {
    "no": "1522895",
    "title": "'26년 10월 입영(26-107회차)하는 해군 병…",
    "posted": "2026-08-20",
@@ -1128,6 +1118,16 @@
    "posted": "2026-01-20",
    "pinned": true,
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=70&gsgeul_no=1521346&mc=usr0000128",
+   "branch": "navy",
+   "board": "notice",
+   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
+  },
+  {
+   "no": "1520551",
+   "title": "2026년 해군 병 연간 모집일정 안내",
+   "posted": "2025-09-22",
+   "pinned": true,
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=70&gsgeul_no=1520551&mc=usr0000128",
    "branch": "navy",
    "board": "notice",
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
