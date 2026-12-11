@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T03:01:52+09:00",
+ "updated_at": "2026-12-12T04:25:54+09:00",
  "source": "https://www.mma.go.kr",
  "errors": [],
  "recruits": [
@@ -241,48 +241,6 @@
    "fetched_at": "2026-12-02T22:04:42+09:00"
   },
   {
-   "id": "93-1523309",
-   "branch": "army",
-   "source": "plan",
-   "title": "2027년 2월 입영 「육군 기술행정병」 모집 안내",
-   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=93&gsgeul_no=1523309&mc=usr0000150",
-   "posted": "2026-10-21",
-   "modified": "2026-10-21",
-   "round": "26-11",
-   "extra": false,
-   "events": {
-    "apply": {
-     "start": "2026-10-28T14:00:00+09:00",
-     "end": "2026-11-03T14:00:00+09:00",
-     "dateOnly": false
-    },
-    "first": {
-     "start": "2026-11-16T10:00:00+09:00",
-     "end": null,
-     "dateOnly": false
-    },
-    "final": {
-     "start": "2026-12-30T10:00:00+09:00",
-     "end": null,
-     "dateOnly": false
-    },
-    "enlist": {
-     "month": "2027-02"
-    }
-   },
-   "attachments": [
-    {
-     "name": "2026년 11회차(27년 2월 입영) 군사특기별 모집계획",
-     "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=93&gsgeul_no=1523309&ilryeon_no=1"
-    },
-    {
-     "name": "2026년 11회차(27년 2월 입영) 응시지방청별 전형일정",
-     "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=93&gsgeul_no=1523309&ilryeon_no=2"
-    }
-   ],
-   "fetched_at": "2026-11-03T08:06:23+09:00"
-  },
-  {
    "id": "94-1523322",
    "branch": "navy",
    "source": "plan",
@@ -373,6 +331,48 @@
     {
      "name": "26-11회차(27년 2월 입영) 해병대 병 모집계획(수정)_드론일정",
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=92&gsgeul_no=1523320&ilryeon_no=1"
+    }
+   ],
+   "fetched_at": "2026-11-03T08:06:23+09:00"
+  },
+  {
+   "id": "93-1523309",
+   "branch": "army",
+   "source": "plan",
+   "title": "2027년 2월 입영 「육군 기술행정병」 모집 안내",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=93&gsgeul_no=1523309&mc=usr0000150",
+   "posted": "2026-10-21",
+   "modified": "2026-10-21",
+   "round": "26-11",
+   "extra": false,
+   "events": {
+    "apply": {
+     "start": "2026-10-28T14:00:00+09:00",
+     "end": "2026-11-03T14:00:00+09:00",
+     "dateOnly": false
+    },
+    "first": {
+     "start": "2026-11-16T10:00:00+09:00",
+     "end": null,
+     "dateOnly": false
+    },
+    "final": {
+     "start": "2026-12-30T10:00:00+09:00",
+     "end": null,
+     "dateOnly": false
+    },
+    "enlist": {
+     "month": "2027-02"
+    }
+   },
+   "attachments": [
+    {
+     "name": "2026년 11회차(27년 2월 입영) 군사특기별 모집계획",
+     "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=93&gsgeul_no=1523309&ilryeon_no=1"
+    },
+    {
+     "name": "2026년 11회차(27년 2월 입영) 응시지방청별 전형일정",
+     "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=93&gsgeul_no=1523309&ilryeon_no=2"
     }
    ],
    "fetched_at": "2026-11-03T08:06:23+09:00"
