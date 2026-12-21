@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T19:27:32+09:00",
+ "updated_at": "2026-12-22T07:36:32+09:00",
  "source": "https://www.mma.go.kr",
  "errors": [],
  "recruits": [
@@ -43,7 +43,102 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=93&gsgeul_no=1523724&ilryeon_no=2"
     }
    ],
-   "fetched_at": "2026-12-21T19:27:32+09:00"
+   "fetched_at": "2026-12-22T07:36:32+09:00"
+  },
+  {
+   "id": "94-1523731",
+   "branch": "navy",
+   "source": "plan",
+   "title": "2027년 4월 입영(27-1회차) 해군 병 모집계획 알림",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=94&gsgeul_no=1523731&mc=usr0000151",
+   "posted": "2026-12-22",
+   "modified": "2026-12-22",
+   "round": "27-1",
+   "extra": false,
+   "events": {
+    "apply": {
+     "start": "2026-12-28T14:00:00+09:00",
+     "end": "2026-12-31T18:00:00+09:00",
+     "dateOnly": false
+    },
+    "first": {
+     "start": "2027-01-22T10:00:00+09:00",
+     "end": null,
+     "dateOnly": false
+    },
+    "exam": {
+     "start": "2027-01-25T00:00:00+09:00",
+     "end": "2027-02-15T23:59:59+09:00",
+     "dateOnly": true
+    },
+    "practical": {
+     "start": "2027-01-25T00:00:00+09:00",
+     "end": "2027-02-15T23:59:59+09:00",
+     "dateOnly": true
+    },
+    "final": {
+     "start": "2027-02-25T10:00:00+09:00",
+     "end": null,
+     "dateOnly": false
+    },
+    "enlist": {
+     "start": "2027-04-26T14:00:00+09:00",
+     "end": null,
+     "dateOnly": false
+    }
+   },
+   "attachments": [
+    {
+     "name": "27-1회차(27년 4월 입영) 해군 병 모집계획",
+     "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=94&gsgeul_no=1523731&ilryeon_no=1"
+    }
+   ],
+   "fetched_at": "2026-12-22T07:36:32+09:00"
+  },
+  {
+   "id": "92-1523733",
+   "branch": "marine",
+   "source": "plan",
+   "title": "2027년 4월 입영(27-1회차) 해군 병 모집계획 알림",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=92&gsgeul_no=1523733&mc=usr0000385",
+   "posted": "2026-12-22",
+   "modified": "2026-12-22",
+   "round": "27-1",
+   "extra": false,
+   "events": {
+    "apply": {
+     "start": "2026-12-28T14:00:00+09:00",
+     "end": "2026-12-31T18:00:00+09:00",
+     "dateOnly": false
+    },
+    "first": {
+     "start": "2027-01-22T10:00:00+09:00",
+     "end": null,
+     "dateOnly": false
+    },
+    "practical": {
+     "start": "2027-01-25T00:00:00+09:00",
+     "end": "2027-02-15T23:59:59+09:00",
+     "dateOnly": true
+    },
+    "final": {
+     "start": "2027-02-25T10:00:00+09:00",
+     "end": null,
+     "dateOnly": false
+    },
+    "enlist": {
+     "start": "2027-04-26T14:00:00+09:00",
+     "end": null,
+     "dateOnly": false
+    }
+   },
+   "attachments": [
+    {
+     "name": "27-1회차(27년 4월 입영) 해병대 병 모집계획",
+     "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=92&gsgeul_no=1523733&ilryeon_no=1"
+    }
+   ],
+   "fetched_at": "2026-12-22T07:36:32+09:00"
   },
   {
    "id": "93-1523557",
@@ -1025,6 +1120,16 @@
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=69&mc=usr0000127"
   },
   {
+   "no": "1523730",
+   "title": "2027년 4월 입영(27-1회차) 해군 병 모집계…",
+   "posted": "2026-12-22",
+   "pinned": true,
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=70&gsgeul_no=1523730&mc=usr0000128",
+   "branch": "navy",
+   "board": "notice",
+   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
+  },
+  {
    "no": "1523610",
    "title": "해군 심해잠수병 수영평가 기준 변경 알림",
    "posted": "2026-12-02",
@@ -1285,6 +1390,16 @@
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=71&mc=usr0000129"
   },
   {
+   "no": "1523732",
+   "title": "2027년 4월 입영(27-1회차) 해군 병 모집계…",
+   "posted": "2026-12-22",
+   "pinned": true,
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=72&gsgeul_no=1523732&mc=usr0000130",
+   "branch": "marine",
+   "board": "notice",
+   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=72&mc=usr0000130"
+  },
+  {
    "no": "1523545",
    "title": "2027년 3월 입영(26-12회차) 해병대 병 모…",
    "posted": "2026-11-23",
@@ -1370,16 +1485,6 @@
    "posted": "2024-10-16",
    "pinned": true,
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=72&gsgeul_no=1518256&mc=usr0000130",
-   "branch": "marine",
-   "board": "notice",
-   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=72&mc=usr0000130"
-  },
-  {
-   "no": "1522423",
-   "title": "(모집인원 수정)2026년 8월 입영하는 해병대 병…",
-   "posted": "2026-06-22",
-   "pinned": false,
-   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=72&gsgeul_no=1522423&mc=usr0000130",
    "branch": "marine",
    "board": "notice",
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=72&mc=usr0000130"
@@ -1498,11 +1603,8 @@
  "_seen_empty": {
   "92-1523223": "2026-10-08",
   "70-1523221": "2026-10-08",
-  "71-1523129": "2026-09-23",
-  "71-1523126": "2026-09-23",
   "72-1523220": "2026-10-08",
   "94-1523222": "2026-10-08",
-  "95-1523127": "2026-09-23",
   "93-1523515": "2026-11-18",
   "94-1523529": "2026-11-19",
   "70-1523528": "2026-11-19",
