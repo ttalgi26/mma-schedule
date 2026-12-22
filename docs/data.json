@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T19:05:52+09:00",
+ "updated_at": "2026-12-23T05:50:02+09:00",
  "source": "https://www.mma.go.kr",
  "errors": [],
  "recruits": [
@@ -43,7 +43,7 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=93&gsgeul_no=1523724&ilryeon_no=2"
     }
    ],
-   "fetched_at": "2026-12-22T19:05:52+09:00"
+   "fetched_at": "2026-12-23T05:50:02+09:00"
   },
   {
    "id": "94-1523731",
@@ -93,7 +93,7 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=94&gsgeul_no=1523731&ilryeon_no=1"
     }
    ],
-   "fetched_at": "2026-12-22T19:05:52+09:00"
+   "fetched_at": "2026-12-23T05:50:02+09:00"
   },
   {
    "id": "92-1523733",
@@ -138,7 +138,7 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=92&gsgeul_no=1523733&ilryeon_no=1"
     }
    ],
-   "fetched_at": "2026-12-22T19:05:52+09:00"
+   "fetched_at": "2026-12-23T05:50:02+09:00"
   },
   {
    "id": "93-1523557",
@@ -1200,16 +1200,6 @@
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
   },
   {
-   "no": "1523114",
-   "title": "'27년 1월 입영(26-10회차)하는 해군 병 모…",
-   "posted": "2026-09-22",
-   "pinned": true,
-   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=70&gsgeul_no=1523114&mc=usr0000128",
-   "branch": "navy",
-   "board": "notice",
-   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
-  },
-  {
    "no": "1521982",
    "title": "(강조) 해군 모집병 어학성적 관련 알림(26-10…",
    "posted": "2026-04-17",
@@ -1255,6 +1245,16 @@
    "posted": "2026-10-20",
    "pinned": false,
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=70&gsgeul_no=1523286&mc=usr0000128",
+   "branch": "navy",
+   "board": "notice",
+   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
+  },
+  {
+   "no": "1523114",
+   "title": "'27년 1월 입영(26-10회차)하는 해군 병 모…",
+   "posted": "2026-09-22",
+   "pinned": false,
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=70&gsgeul_no=1523114&mc=usr0000128",
    "branch": "navy",
    "board": "notice",
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
@@ -1440,16 +1440,6 @@
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=72&mc=usr0000130"
   },
   {
-   "no": "1523117",
-   "title": "'27년 1월 입영(26-10회차)하는 해병대 병…",
-   "posted": "2026-09-22",
-   "pinned": true,
-   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=72&gsgeul_no=1523117&mc=usr0000130",
-   "branch": "marine",
-   "board": "notice",
-   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=72&mc=usr0000130"
-  },
-  {
    "no": "1522886",
    "title": "'26년 12월 입영(26-9회차)하는 해병대 병…",
    "posted": "2026-08-20",
@@ -1485,6 +1475,16 @@
    "posted": "2024-10-16",
    "pinned": true,
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=72&gsgeul_no=1518256&mc=usr0000130",
+   "branch": "marine",
+   "board": "notice",
+   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=72&mc=usr0000130"
+  },
+  {
+   "no": "1523117",
+   "title": "'27년 1월 입영(26-10회차)하는 해병대 병…",
+   "posted": "2026-09-22",
+   "pinned": false,
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=72&gsgeul_no=1523117&mc=usr0000130",
    "branch": "marine",
    "board": "notice",
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=72&mc=usr0000130"
