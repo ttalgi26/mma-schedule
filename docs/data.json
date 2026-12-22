@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T07:36:32+09:00",
+ "updated_at": "2026-12-22T19:05:52+09:00",
  "source": "https://www.mma.go.kr",
  "errors": [],
  "recruits": [
@@ -43,7 +43,7 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=93&gsgeul_no=1523724&ilryeon_no=2"
     }
    ],
-   "fetched_at": "2026-12-22T07:36:32+09:00"
+   "fetched_at": "2026-12-22T19:05:52+09:00"
   },
   {
    "id": "94-1523731",
@@ -93,13 +93,13 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=94&gsgeul_no=1523731&ilryeon_no=1"
     }
    ],
-   "fetched_at": "2026-12-22T07:36:32+09:00"
+   "fetched_at": "2026-12-22T19:05:52+09:00"
   },
   {
    "id": "92-1523733",
    "branch": "marine",
    "source": "plan",
-   "title": "2027년 4월 입영(27-1회차) 해군 병 모집계획 알림",
+   "title": "2027년 4월 입영(27-1회차) 해병대 병 모집계획 알림",
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=92&gsgeul_no=1523733&mc=usr0000385",
    "posted": "2026-12-22",
    "modified": "2026-12-22",
@@ -138,7 +138,7 @@
      "url": "https://www.mma.go.kr/boardFileDown.do?gesipan_id=92&gsgeul_no=1523733&ilryeon_no=1"
     }
    ],
-   "fetched_at": "2026-12-22T07:36:32+09:00"
+   "fetched_at": "2026-12-22T19:05:52+09:00"
   },
   {
    "id": "93-1523557",
@@ -980,16 +980,6 @@
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=69&mc=usr0000127"
   },
   {
-   "no": "1523531",
-   "title": "(수정)2027년 3월 입영 「육군 기술행정병」 모…",
-   "posted": "2026-11-20",
-   "pinned": true,
-   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=69&gsgeul_no=1523531&mc=usr0000127",
-   "branch": "army",
-   "board": "notice",
-   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=69&mc=usr0000127"
-  },
-  {
    "no": "1523489",
    "title": "(전문특기병) 육군 전문특기병 선발기준(체력평가)…",
    "posted": "2026-11-16",
@@ -1095,6 +1085,16 @@
    "posted": "2026-11-25",
    "pinned": false,
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=69&gsgeul_no=1523558&mc=usr0000127",
+   "branch": "army",
+   "board": "notice",
+   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=69&mc=usr0000127"
+  },
+  {
+   "no": "1523531",
+   "title": "(수정)2027년 3월 입영 「육군 기술행정병」 모…",
+   "posted": "2026-11-20",
+   "pinned": false,
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=69&gsgeul_no=1523531&mc=usr0000127",
    "branch": "army",
    "board": "notice",
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=69&mc=usr0000127"
@@ -1260,6 +1260,16 @@
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=70&mc=usr0000128"
   },
   {
+   "no": "1523736",
+   "title": "'27년 4월 입영(27-1회차) 공군 전문기술병·…",
+   "posted": "2026-12-22",
+   "pinned": true,
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=71&gsgeul_no=1523736&mc=usr0000129",
+   "branch": "airforce",
+   "board": "notice",
+   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=71&mc=usr0000129"
+  },
+  {
    "no": "1523541",
    "title": "'27년 3월 입영(26-12회차) 공군 전문기술병…",
    "posted": "2026-11-23",
@@ -1380,18 +1390,8 @@
    "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=71&mc=usr0000129"
   },
   {
-   "no": "1522878",
-   "title": "'26년 12월 입영(26-9회차) 공군 전문기술병…",
-   "posted": "2026-08-20",
-   "pinned": false,
-   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=71&gsgeul_no=1522878&mc=usr0000129",
-   "branch": "airforce",
-   "board": "notice",
-   "listUrl": "https://www.mma.go.kr/board/boardList.do?gesipan_id=71&mc=usr0000129"
-  },
-  {
    "no": "1523732",
-   "title": "2027년 4월 입영(27-1회차) 해군 병 모집계…",
+   "title": "2027년 4월 입영(27-1회차) 해병대 병 모집…",
    "posted": "2026-12-22",
    "pinned": true,
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=72&gsgeul_no=1523732&mc=usr0000130",
